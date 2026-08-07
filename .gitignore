@@ -1,0 +1,11 @@
+database.sqlite
+*.sqlite
+*.sqlite3
+
+uploads/*
+!uploads/.gitkeep
+!uploads/conferences/
+!uploads/conferences/.gitkeep
+
+.DS_Store
+Thumbs.db
